@@ -95,3 +95,41 @@ dummy_confusion_matrix:
   type: matplotlib.MatplotlibDataset
   filepath: data/08_reporting/dummy_confusion_matrix.png
   versioned: true
+
+
+# Feature engineering datasets
+
+X_train_scaled:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/X_train_scaled.parquet
+
+X_test_scaled:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/X_test_scaled.parquet
+
+X_train_selected:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/X_train_selected.parquet
+
+X_test_selected:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/X_test_selected.parquet
+
+# Training and testing datasets
+
+X_train:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/X_train.parquet
+
+X_test:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/X_test.parquet
+
+y_train:
+  type: pickle.PickleDataset
+  filepath: data/05_model_input/y_train.pickle
+
+y_test:
+  type: pickle.PickleDataset
+  filepath: data/05_model_input/y_test.pickle
+
